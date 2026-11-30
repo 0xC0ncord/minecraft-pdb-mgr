@@ -1,4 +1,4 @@
-FROM docker.io/library/rust:1.100.0-alpine@sha256:8d0e82abfdf9a38071e07cabc5afba4ddbe077631a80e4e742a760c38beadc33 AS builder
+FROM docker.io/library/rust:1.100.1-alpine@sha256:58c0847f0a3b39cdc40cfa54ee50ae7e28a0ca255a61dc4879229c8c2da7ab72 AS builder
 COPY --chmod=0755 . /build
 RUN apk update && \
     apk add clang lld && \
